@@ -1,0 +1,92 @@
+<div class="tool-layout">
+  <div class="tool-main">
+    <div class="data-bar" data-data-bar>
+      <span class="data-bar-status"><span class="dot" aria-hidden="true"></span><span data-save-status>数据只保存在本机浏览器</span></span>
+      <div class="data-bar-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-export>导出 JSON</button>
+        <button class="btn btn-soft btn-sm" type="button" data-import>导入数据</button>
+        <input type="file" accept="application/json,.json" hidden data-import-file>
+        <button class="btn btn-danger btn-sm" type="button" data-clear>清空数据</button>
+      </div>
+    </div>
+
+    <section class="tool-panel" aria-labelledby="htAddTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="htAddTitle">添加习惯并在月历上打卡</h2>
+          <p class="tool-panel-desc">同时追踪的习惯建议不超过三个。先让一个小习惯稳定下来，再考虑增加新的。</p>
+        </div>
+      </div>
+      <div class="ht-top">
+        <form class="ht-form" data-ht-form novalidate>
+          <div class="field">
+            <label class="field-label" for="htName">习惯名称</label>
+            <input class="input" id="htName" type="text" maxlength="30" placeholder="例如：睡前阅读 10 分钟" autocomplete="off">
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label class="field-label" for="htFreq">频率</label>
+              <select class="select" id="htFreq">
+                <option value="daily">每天</option>
+                <option value="workdays">工作日（周一至周五）</option>
+                <option value="custom">自定义星期</option>
+              </select>
+            </div>
+            <div class="field" data-ht-custom hidden>
+              <span class="field-label">选择星期</span>
+              <div class="ht-weekday-picker" data-ht-weekdays></div>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">添加习惯</button>
+          </div>
+        </form>
+        <div class="stat-row stat-row-3" data-ht-stats></div>
+      </div>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="htMonthTitle">
+      <div class="ht-monthbar">
+        <div>
+          <h2 class="tool-panel-title" id="htMonthTitle">月度打卡视图</h2>
+          <p class="tool-panel-desc">点击圆点即可打卡或取消。未安排的日期显示为灰点，未来的日期暂不可打卡。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+          <div class="stepper">
+            <button type="button" data-ht-prev aria-label="上个月">‹</button>
+            <span class="stepper-label" data-ht-monthlabel style="min-width:110px"></span>
+            <button type="button" data-ht-next aria-label="下个月">›</button>
+          </div>
+          <button class="btn btn-soft btn-sm" type="button" data-ht-thismonth>回到本月</button>
+        </div>
+      </div>
+      <div data-ht-table></div>
+    </section>
+  </div>
+
+  <aside class="tool-aside">
+    <div class="tool-hint">
+      <h3>怎样让打卡真正有用</h3>
+      <ul>
+        <li><strong>小一点</strong>：把习惯缩小到「不可能失败」的程度，比如「读一页」而不是「读半小时」。</li>
+        <li><strong>绑定情境</strong>：把新习惯接在已有动作之后，例如「刷完牙后，立刻读一页书」。</li>
+        <li><strong>允许中断</strong>：漏掉一天很正常，规则是「绝不连续漏掉两次」。</li>
+        <li><strong>看趋势而非完美</strong>：月度完成率 70% 就已经是很稳定的习惯。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>连续天数怎么算</h3>
+      <ul>
+        <li>只统计你需要执行的日期，非计划日不会中断连续记录。</li>
+        <li>今天尚未打卡时，连续天数暂时从昨天往前计算，今天打卡后会加上。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>关于数据</h3>
+      <ul>
+        <li>习惯与打卡记录保存在当前浏览器的 LocalStorage。</li>
+        <li>换设备前，请先导出 JSON 备份。</li>
+      </ul>
+    </div>
+  </aside>
+</div>

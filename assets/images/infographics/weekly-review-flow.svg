@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 208" role="img" aria-label="每周复盘流程图：回顾事实、评估进度、分析原因、提炼经验、调整计划、确定下一步行动，然后进入下一周循环">
+  <defs>
+    <marker id="wrArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#a9b8c8"/>
+    </marker>
+  </defs>
+  <text x="22" y="30" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" letter-spacing="1.6" fill="#7f93a8">每周复盘 · 六个步骤形成闭环</text>
+  <rect x="22" y="52" width="108" height="70" rx="12" fill="#102a43" stroke="#102a43"/>
+    <text x="36" y="74" font-family="Georgia,'Times New Roman',serif" font-size="11" font-weight="700" fill="#9fc7ab">01</text>
+    <text x="76" y="95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="700" fill="#f7f3ea">回顾事实</text>
+    <text x="76" y="112" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="9.5" fill="#b6c7d6">记录发生了什么</text><path d="M132 87 h8" stroke="#a9b8c8" stroke-width="1.6" marker-end="url(#wrArrow)"/><rect x="144" y="52" width="108" height="70" rx="12" fill="#fffefb" stroke="#e5dfd2"/>
+    <text x="158" y="74" font-family="Georgia,'Times New Roman',serif" font-size="11" font-weight="700" fill="#7f93a8">02</text>
+    <text x="198" y="95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="700" fill="#102a43">评估进度</text>
+    <text x="198" y="112" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="9.5" fill="#7f93a8">对比目标与结果</text><path d="M254 87 h8" stroke="#a9b8c8" stroke-width="1.6" marker-end="url(#wrArrow)"/><rect x="266" y="52" width="108" height="70" rx="12" fill="#fffefb" stroke="#e5dfd2"/>
+    <text x="280" y="74" font-family="Georgia,'Times New Roman',serif" font-size="11" font-weight="700" fill="#7f93a8">03</text>
+    <text x="320" y="95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="700" fill="#102a43">分析原因</text>
+    <text x="320" y="112" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="9.5" fill="#7f93a8">区分可控与不可控</text><path d="M376 87 h8" stroke="#a9b8c8" stroke-width="1.6" marker-end="url(#wrArrow)"/><rect x="388" y="52" width="108" height="70" rx="12" fill="#fffefb" stroke="#e5dfd2"/>
+    <text x="402" y="74" font-family="Georgia,'Times New Roman',serif" font-size="11" font-weight="700" fill="#7f93a8">04</text>
+    <text x="442" y="95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="700" fill="#102a43">提炼经验</text>
+    <text x="442" y="112" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="9.5" fill="#7f93a8">留下一条可复用的教训</text><path d="M498 87 h8" stroke="#a9b8c8" stroke-width="1.6" marker-end="url(#wrArrow)"/><rect x="510" y="52" width="108" height="70" rx="12" fill="#fffefb" stroke="#e5dfd2"/>
+    <text x="524" y="74" font-family="Georgia,'Times New Roman',serif" font-size="11" font-weight="700" fill="#7f93a8">05</text>
+    <text x="564" y="95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="700" fill="#102a43">调整计划</text>
+    <text x="564" y="112" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="9.5" fill="#7f93a8">删减、改写或新增</text><path d="M620 87 h8" stroke="#a9b8c8" stroke-width="1.6" marker-end="url(#wrArrow)"/><rect x="632" y="52" width="108" height="70" rx="12" fill="#fffefb" stroke="#e5dfd2"/>
+    <text x="646" y="74" font-family="Georgia,'Times New Roman',serif" font-size="11" font-weight="700" fill="#7f93a8">06</text>
+    <text x="686" y="95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="700" fill="#102a43">下一步行动</text>
+    <text x="686" y="112" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="9.5" fill="#7f93a8">下周最重要的三件事</text>
+  <path d="M688 122 V 156 H 76 V 128" fill="none" stroke="#4f7a63" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#wrArrow)"/>
+  <rect x="292" y="144" width="176" height="24" rx="12" fill="#f6f2e9" stroke="#e5dfd2"/>
+  <text x="380" y="160" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#4f7a63">带着调整后的计划进入下一周</text>
+</svg>

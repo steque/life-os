@@ -1,0 +1,97 @@
+<div class="tool-layout">
+  <div class="tool-main">
+    <div class="data-bar" data-data-bar>
+      <span class="data-bar-status"><span class="dot" aria-hidden="true"></span><span data-save-status>数据只保存在本机浏览器</span></span>
+      <div class="data-bar-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-export>导出 JSON</button>
+        <button class="btn btn-soft btn-sm" type="button" data-import>导入数据</button>
+        <input type="file" accept="application/json,.json" hidden data-import-file>
+        <button class="btn btn-danger btn-sm" type="button" data-clear>清空数据</button>
+      </div>
+    </div>
+
+    <section class="tool-panel" aria-labelledby="taRecordTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="taRecordTitle">记录这一天的活动</h2>
+          <p class="tool-panel-desc">先点常用活动快速添加，再用下面的表单补充其他活动。时间审计的关键是「如实记录」，而不是「记录得很漂亮」。</p>
+        </div>
+        <div class="field" style="min-width:168px">
+          <label class="field-label" for="taDate">审计日期</label>
+          <input class="input" id="taDate" type="date" data-ta-date>
+        </div>
+      </div>
+
+      <div class="ta-presets" data-ta-presets aria-label="常用活动快捷添加"></div>
+
+      <form class="ta-form" data-ta-form novalidate>
+        <div class="field">
+          <label class="field-label" for="taName">活动名称</label>
+          <input class="input" id="taName" type="text" maxlength="40" placeholder="例如：写周报、刷短视频、接孩子" autocomplete="off">
+        </div>
+        <div class="field">
+          <label class="field-label" for="taCat">类别</label>
+          <select class="select" id="taCat" name="category"></select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="taHours">时长（小时）</label>
+          <input class="input" id="taHours" type="number" min="0.25" max="24" step="0.25" value="1" inputmode="decimal">
+        </div>
+        <button class="btn btn-primary" type="submit">添加记录</button>
+      </form>
+
+      <div class="ta-list" data-ta-list></div>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="taChartTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="taChartTitle">时间分布</h2>
+          <p class="tool-panel-desc">按类别汇总当天的已记录时间。总时长不足或超过 24 小时都会给出提醒。</p>
+        </div>
+      </div>
+      <div class="stat-row stat-row-3" data-ta-stats></div>
+      <div class="ta-chart" style="margin-top:18px">
+        <div data-ta-donut></div>
+        <div class="ta-bars" data-ta-bars></div>
+      </div>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="taDiagTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="taDiagTitle">时间使用诊断</h2>
+          <p class="tool-panel-desc">根据你记录的数据给出的一般性提醒，仅供参考，不构成健康建议。</p>
+        </div>
+      </div>
+      <ul class="ta-issues" data-ta-issues></ul>
+    </section>
+  </div>
+
+  <aside class="tool-aside">
+    <div class="tool-hint">
+      <h3>为什么要做时间审计</h3>
+      <ul>
+        <li>人对时间的记忆并不可靠，常常高估学习时间、低估手机时间。</li>
+        <li>先连续记录 3—7 天（包括周末），再看规律。</li>
+        <li>审计的目的不是审判自己，而是看见真实的时间流向。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>记录小技巧</h3>
+      <ul>
+        <li>按事件记，不必精确到分钟，15 分钟粒度即可。</li>
+        <li>「通勤时听播客」可以记在通勤，也可记在学习，保持一致即可。</li>
+        <li>碎片时间可以合并成一条「其他」，但要如实估算。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>关于数据</h3>
+      <ul>
+        <li>记录按日期保存在当前浏览器的 LocalStorage。</li>
+        <li>切换日期可以查看或补记其他日子。</li>
+        <li>清理浏览器数据前，记得先导出 JSON 备份。</li>
+      </ul>
+    </div>
+  </aside>
+</div>

@@ -1,0 +1,83 @@
+<div class="tool-layout">
+  <div class="tool-main">
+    <div class="data-bar" data-data-bar>
+      <span class="data-bar-status"><span class="dot" aria-hidden="true"></span><span data-save-status>数据只保存在本机浏览器</span></span>
+      <div class="data-bar-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-export>导出 JSON</button>
+        <button class="btn btn-soft btn-sm" type="button" data-import>导入数据</button>
+        <input type="file" accept="application/json,.json" hidden data-import-file>
+        <button class="btn btn-danger btn-sm" type="button" data-clear>清空数据</button>
+      </div>
+    </div>
+
+    <section class="tool-panel" aria-labelledby="lbScoreTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="lbScoreTitle">给八个生活维度打分</h2>
+          <p class="tool-panel-desc">1 分表示「非常不满意或几乎没有投入」，10 分表示「非常满意、状态很好」。凭第一感觉打分即可，不必反复斟酌。</p>
+        </div>
+        <span class="filter-count" data-lb-updated>尚未保存</span>
+      </div>
+      <div class="lb-layout">
+        <div class="lb-dims" data-lb-dims></div>
+        <div>
+          <div class="lb-chart-wrap" data-lb-chart></div>
+          <div class="lb-legend">
+            <span>内圈 1—4 分</span>
+            <span>中圈 5—7 分</span>
+            <span>外圈 8—10 分</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="lbAnalysisTitle">
+      <div class="tool-panel-head">
+        <h2 class="tool-panel-title" id="lbAnalysisTitle">失衡分析与改善建议</h2>
+      </div>
+      <div class="lb-analysis" data-lb-analysis></div>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="lbHistoryTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="lbHistoryTitle">评估记录</h2>
+          <p class="tool-panel-desc">保存当前分数，之后可以对比不同时期的变化。你也可以载入某次记录继续修改。</p>
+        </div>
+        <button class="btn btn-secondary btn-sm" type="button" data-lb-save>保存本次评估</button>
+      </div>
+      <div data-lb-history></div>
+    </section>
+  </div>
+
+  <aside class="tool-aside">
+    <div class="tool-hint">
+      <h3>怎么理解这八个维度</h3>
+      <ul>
+        <li><strong>健康</strong>：睡眠、身体状态与日常活动。</li>
+        <li><strong>工作</strong>：工作状态、成就感与可持续性。</li>
+        <li><strong>财务</strong>：收支、储蓄与财务安全感。</li>
+        <li><strong>家庭</strong>：与家人的陪伴、沟通与责任分担。</li>
+        <li><strong>关系</strong>：朋友、伙伴与社群连接。</li>
+        <li><strong>成长</strong>：学习、能力提升与自我实现。</li>
+        <li><strong>休闲</strong>：放松、兴趣与纯粹的享受。</li>
+        <li><strong>精神生活</strong>：意义感、内心秩序与价值观。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>如何使用结果</h3>
+      <ul>
+        <li>不必追求八项满分，重点看是否有领域长期低于 5 分。</li>
+        <li>一个季度调整一到两个领域，比同时全面开战更可持续。</li>
+        <li>每季度重新评估一次，观察变化趋势。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>关于数据</h3>
+      <ul>
+        <li>所有分数只保存在当前浏览器的 LocalStorage。</li>
+        <li>更换设备或清除浏览器数据后不会保留，可先导出 JSON 备份。</li>
+      </ul>
+    </div>
+  </aside>
+</div>

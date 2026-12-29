@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-label="人生操作系统五层架构图：人生方向、目标系统、资源系统、执行系统与反馈系统，反馈系统通过复盘回路返回并优化上层系统">
+  <defs>
+    <marker id="archArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#9fc7ab"/>
+    </marker>
+    <linearGradient id="archLoop" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#9fc7ab"/>
+      <stop offset="1" stop-color="#8fb8d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="620" rx="26" fill="#102a43"/>
+  <text x="36" y="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="2.6" fill="#8ea6ba">LIFE OS · 人生操作系统全景图</text>
+  
+    <g>
+      <rect x="36" y="44" width="596" height="86" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="36" y="44" width="6" height="86" rx="3" fill="#8fb8d8"/>
+      <text x="62" y="72" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="2.4" fill="#8fb8d8">第一层 · DIRECTION</text>
+      <text x="62" y="106" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" font-weight="700" fill="#f7f3ea">人生方向</text>
+      <text x="608" y="82" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="12.5" fill="#b6c7d6">价值观 · 愿景</text>
+      <text x="608" y="104" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8ea6ba">人生角色 · 长期选择</text>
+    </g>
+    <g>
+      <rect x="36" y="146" width="596" height="86" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="36" y="146" width="6" height="86" rx="3" fill="#dba885"/>
+      <text x="62" y="174" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="2.4" fill="#dba885">第二层 · GOALS</text>
+      <text x="62" y="208" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" font-weight="700" fill="#f7f3ea">目标系统</text>
+      <text x="608" y="184" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="12.5" fill="#b6c7d6">长期目标 · 年度目标</text>
+      <text x="608" y="206" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8ea6ba">季度目标 · 项目拆解</text>
+    </g>
+    <g>
+      <rect x="36" y="248" width="596" height="86" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="36" y="248" width="6" height="86" rx="3" fill="#e3c587"/>
+      <text x="62" y="276" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="2.4" fill="#e3c587">第三层 · RESOURCES</text>
+      <text x="62" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" font-weight="700" fill="#f7f3ea">资源系统</text>
+      <text x="608" y="286" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="12.5" fill="#b6c7d6">时间 · 精力</text>
+      <text x="608" y="308" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8ea6ba">注意力 · 金钱 · 知识</text>
+    </g>
+    <g>
+      <rect x="36" y="350" width="596" height="86" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="36" y="350" width="6" height="86" rx="3" fill="#9fc7ab"/>
+      <text x="62" y="378" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="2.4" fill="#9fc7ab">第四层 · EXECUTION</text>
+      <text x="62" y="412" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" font-weight="700" fill="#f7f3ea">执行系统</text>
+      <text x="608" y="388" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="12.5" fill="#b6c7d6">习惯 · 日程</text>
+      <text x="608" y="410" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8ea6ba">专注 · 行动 · 环境设计</text>
+    </g>
+    <g>
+      <rect x="36" y="452" width="596" height="86" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="36" y="452" width="6" height="86" rx="3" fill="#c5b8e6"/>
+      <text x="62" y="480" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="2.4" fill="#c5b8e6">第五层 · FEEDBACK</text>
+      <text x="62" y="514" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" font-weight="700" fill="#f7f3ea">反馈系统</text>
+      <text x="608" y="490" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="12.5" fill="#b6c7d6">数据记录 · 日常复盘</text>
+      <text x="608" y="512" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8ea6ba">周期评估 · 系统优化</text>
+    </g>
+  <path d="M632 495 H688 Q700 495 700 483 V89 Q700 77 688 77 H642" fill="none" stroke="url(#archLoop)" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#archArrow)"/>
+  <text x="718" y="290" transform="rotate(90 718 290)" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#9fc7ab">反馈闭环 · 复盘让系统持续迭代</text>
+</svg>

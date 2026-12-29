@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="精力管理的四个维度模型：身体、情绪、认知与精神围绕中心相互影响，需要通过消耗与恢复保持平衡">
+  <text x="26" y="14" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11" letter-spacing="1.6" fill="#7f93a8"></text>
+  <line x1="256" y1="90" x2="330" y2="128" stroke="#c3ccd6" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <line x1="504" y1="90" x2="430" y2="128" stroke="#c3ccd6" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <line x1="256" y1="208" x2="330" y2="172" stroke="#c3ccd6" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <line x1="504" y1="208" x2="430" y2="172" stroke="#c3ccd6" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <rect x="26" y="18" width="230" height="72" rx="14" fill="#e6efe9" stroke="#4f7a63" stroke-opacity="0.35"/>
+      <rect x="26" y="18" width="5" height="72" rx="2.5" fill="#4f7a63"/>
+      <text x="46" y="48" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14.5" font-weight="700" fill="#102a43">身体 · Physical</text>
+      <text x="46" y="70" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#405d78">睡眠、运动、饮食、休息节律</text>
+<rect x="504" y="18" width="230" height="72" rx="14" fill="#f6ebe3" stroke="#a8623f" stroke-opacity="0.35"/>
+      <rect x="504" y="18" width="5" height="72" rx="2.5" fill="#a8623f"/>
+      <text x="524" y="48" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14.5" font-weight="700" fill="#102a43">情绪 · Emotional</text>
+      <text x="524" y="70" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#405d78">关系质量、压力、安全感与支持</text>
+<rect x="26" y="208" width="230" height="72" rx="14" fill="#e6eff6" stroke="#3f6f96" stroke-opacity="0.35"/>
+      <rect x="26" y="208" width="5" height="72" rx="2.5" fill="#3f6f96"/>
+      <text x="46" y="238" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14.5" font-weight="700" fill="#102a43">认知 · Mental</text>
+      <text x="46" y="260" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#405d78">专注、决策、信息负荷、切换成本</text>
+<rect x="504" y="208" width="230" height="72" rx="14" fill="#ece9f4" stroke="#6b5b95" stroke-opacity="0.35"/>
+      <rect x="504" y="208" width="5" height="72" rx="2.5" fill="#6b5b95"/>
+      <text x="524" y="238" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14.5" font-weight="700" fill="#102a43">精神 · Spiritual</text>
+      <text x="524" y="260" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#405d78">意义感、价值观、与更大整体的连接</text>
+  <circle cx="380" cy="150" r="60" fill="#102a43"/>
+  <circle cx="380" cy="150" r="50" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.4"/>
+  <text x="380" y="146" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="18" font-weight="700" fill="#f7f3ea">精力</text>
+  <text x="380" y="168" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#b6c7d6">消耗 ↔ 恢复</text>
+</svg>

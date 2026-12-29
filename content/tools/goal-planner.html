@@ -1,0 +1,113 @@
+<div class="tool-layout">
+  <div class="tool-main">
+    <div class="data-bar" data-data-bar>
+      <span class="data-bar-status"><span class="dot" aria-hidden="true"></span><span data-save-status>数据只保存在本机浏览器</span></span>
+      <div class="data-bar-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-export>导出 JSON</button>
+        <button class="btn btn-soft btn-sm" type="button" data-import>导入数据</button>
+        <input type="file" accept="application/json,.json" hidden data-import-file>
+        <button class="btn btn-danger btn-sm" type="button" data-clear>清空数据</button>
+      </div>
+    </div>
+
+    <section class="tool-panel" aria-labelledby="gpAddTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="gpAddTitle">添加一个目标</h2>
+          <p class="tool-panel-desc">先写下你想达成的结果，再在目标卡片里把它拆成可以勾选的小步骤。目标越具体，越容易判断是否完成。</p>
+        </div>
+      </div>
+      <form class="form-grid" data-goal-form novalidate>
+        <div class="field span-2">
+          <label class="field-label" for="gpTitle">目标名称</label>
+          <input class="input" id="gpTitle" name="title" type="text" maxlength="80" placeholder="例如：三个月内完成一次 10 公里跑步" autocomplete="off" required>
+        </div>
+        <div class="field">
+          <label class="field-label" for="gpCategory">分类</label>
+          <select class="select" id="gpCategory" name="category">
+            <option value="work">事业与工作</option>
+            <option value="learn">学习与成长</option>
+            <option value="health">健康与运动</option>
+            <option value="finance">财务</option>
+            <option value="family">家庭与关系</option>
+            <option value="interest">兴趣与创造</option>
+            <option value="other">其他</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="gpPriority">优先级</label>
+          <select class="select" id="gpPriority" name="priority">
+            <option value="high">高 · 本季度必须推进</option>
+            <option value="mid" selected>中 · 重要但不紧急</option>
+            <option value="low">低 · 有余力时再做</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="gpStart">开始日期</label>
+          <input class="input" id="gpStart" name="start" type="date">
+        </div>
+        <div class="field">
+          <label class="field-label" for="gpDue">截止日期（可选）</label>
+          <input class="input" id="gpDue" name="due" type="date">
+        </div>
+        <div class="form-actions span-2">
+          <button class="btn btn-primary" type="submit">添加目标</button>
+          <button class="btn btn-ghost" type="reset">重置表单</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="gpListTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h2 class="tool-panel-title" id="gpListTitle">我的目标</h2>
+          <p class="tool-panel-desc">完成目标是「勾选」出来的：在卡片下方添加下一步行动，每完成一步就勾掉一个。</p>
+        </div>
+      </div>
+      <div class="stat-row gp-stats" data-gp-stats></div>
+      <div class="gp-filters">
+        <div class="segmented" role="group" aria-label="按状态筛选" data-gp-filter>
+          <button class="is-active" type="button" data-filter="all">全部</button>
+          <button type="button" data-filter="active">进行中</button>
+          <button type="button" data-filter="done">已完成</button>
+        </div>
+        <label class="field" style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-500)">
+          排序
+          <select class="select" data-gp-sort style="width:auto;min-height:36px;padding:6px 34px 6px 12px;font-size:13.5px">
+            <option value="priority">按优先级</option>
+            <option value="due">按截止日期</option>
+            <option value="created">按创建时间</option>
+          </select>
+        </label>
+      </div>
+      <div class="gp-list" data-gp-list></div>
+    </section>
+  </div>
+
+  <aside class="tool-aside">
+    <div class="tool-hint">
+      <h3>一个目标应该长什么样</h3>
+      <ul>
+        <li><strong>具体</strong>：能说清「做到什么程度算完成」。</li>
+        <li><strong>有时限</strong>：给截止日期，但允许根据现实调整。</li>
+        <li><strong>可拆解</strong>：能列出三到七个行动步骤。</li>
+        <li><strong>有取舍</strong>：高优先级的目标，每季度不超过三个。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>如何拆解步骤</h3>
+      <ul>
+        <li>每一步最好能在 30—90 分钟内开始。</li>
+        <li>用动词开头：读、写、约、做、提交。</li>
+        <li>先加第一个「本周就能做」的步骤，其余边做边补。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>关于数据</h3>
+      <ul>
+        <li>目标与步骤保存在当前浏览器的 LocalStorage。</li>
+        <li>清理浏览器数据前，记得先导出 JSON 备份。</li>
+      </ul>
+    </div>
+  </aside>
+</div>

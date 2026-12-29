@@ -1,0 +1,69 @@
+<div class="tool-layout">
+  <div class="tool-main">
+    <div class="data-bar" data-data-bar>
+      <span class="data-bar-status"><span class="dot" aria-hidden="true"></span><span data-save-status>数据只保存在本机浏览器</span></span>
+      <div class="data-bar-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-export>导出 JSON</button>
+        <button class="btn btn-soft btn-sm" type="button" data-import>导入数据</button>
+        <input type="file" accept="application/json,.json" hidden data-import-file>
+        <button class="btn btn-danger btn-sm" type="button" data-clear>清空数据</button>
+      </div>
+    </div>
+
+    <section class="tool-panel" aria-labelledby="wrTitle">
+      <div class="wp-weekbar">
+        <div>
+          <h2 class="tool-panel-title" id="wrTitle">每周复盘</h2>
+          <span class="wp-week-label" data-wr-label></span>
+          <span class="wp-week-range" data-wr-range></span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+          <div class="stepper">
+            <button type="button" data-wr-prev aria-label="上一周">‹</button>
+            <span class="stepper-label" data-wr-steplabel></span>
+            <button type="button" data-wr-next aria-label="下一周">›</button>
+          </div>
+          <button class="btn btn-soft btn-sm" type="button" data-wr-today>回到本周</button>
+        </div>
+      </div>
+
+      <div class="wr-progress" style="margin-bottom:6px">
+        <span>完成进度</span>
+        <span class="bar-track"><span class="bar-fill" style="display:block;width:0%" data-wr-bar></span></span>
+        <span><b data-wr-count>0</b> / 8</span>
+        <span class="text-muted" data-wr-saved style="font-size:12.5px;min-width:96px;text-align:right">尚未填写</span>
+      </div>
+
+      <div data-wr-questions></div>
+
+      <div class="form-actions" style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line-soft)">
+        <button class="btn btn-primary" type="button" data-wr-export>导出 Markdown</button>
+        <button class="btn btn-secondary" type="button" data-wr-copy>复制 Markdown</button>
+        <button class="btn btn-ghost" type="button" data-wr-clearweek>清空本周内容</button>
+      </div>
+    </section>
+  </div>
+
+  <aside class="tool-aside">
+    <div class="tool-hint">
+      <h3>复盘的三个原则</h3>
+      <ul>
+        <li><strong>只写事实</strong>：先描述发生了什么，再评价好坏。</li>
+        <li><strong>找原因，不找借口也不自责</strong>：区分可控与不可控。</li>
+        <li><strong>落到下一步</strong>：每次复盘至少产出一个具体的调整。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>历史记录</h3>
+      <div class="wr-history" data-wr-history></div>
+    </div>
+    <div class="tool-hint">
+      <h3>关于数据</h3>
+      <ul>
+        <li>复盘内容按周保存在当前浏览器的 LocalStorage。</li>
+        <li>输入时会自动保存，建议每周日花 20—30 分钟完成。</li>
+        <li>导出 Markdown 后可以放进自己的笔记软件归档。</li>
+      </ul>
+    </div>
+  </aside>
+</div>

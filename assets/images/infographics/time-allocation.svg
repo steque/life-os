@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" role="img" aria-label="一天 24 小时时间分配示例：睡眠 7.5 小时、工作 8 小时、通勤 1 小时、家庭 2 小时、娱乐 2.5 小时、学习 0.5 小时、运动 0.5 小时、其他 2 小时">
+  <text x="30" y="30" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" letter-spacing="1.6" fill="#7f93a8">一天 24 小时都去了哪里（示例）</text>
+  <text x="30" y="58" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="15" font-weight="700" fill="#102a43">先记录，再优化：一周时间审计的典型分布</text>
+  <rect x="30.0" y="70" width="216.8" height="46" rx="7" fill="#8ea6ba"/><text x="139.4" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="700" fill="#ffffff">7.5h</text><rect x="248.8" y="70" width="231.3" height="46" rx="7" fill="#3f6f96"/><text x="365.4" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="700" fill="#ffffff">8h</text><rect x="482.1" y="70" width="27.2" height="46" rx="7" fill="#c9bfa9"/><rect x="511.3" y="70" width="56.3" height="46" rx="7" fill="#b08a4a"/><text x="540.4" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="700" fill="#ffffff">2h</text><rect x="569.6" y="70" width="70.9" height="46" rx="7" fill="#a8623f"/><text x="606.0" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="700" fill="#ffffff">2.5h</text><rect x="642.5" y="70" width="12.6" height="46" rx="7" fill="#4f7a63"/><rect x="657.1" y="70" width="12.6" height="46" rx="7" fill="#4c8a86"/><rect x="671.7" y="70" width="56.3" height="46" rx="7" fill="#d8d0c0"/><text x="700.8" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" font-weight="700" fill="#ffffff">2h</text>
+  <line x1="30" y1="132" x2="730" y2="132" stroke="#e5dfd2" stroke-width="1"/>
+  <circle cx="36" cy="162" r="5" fill="#8ea6ba"/>
+    <text x="48" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">睡眠</text>
+    <text x="92" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">7.5 小时</text>
+    <text x="150" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">31%</text><circle cx="214" cy="162" r="5" fill="#3f6f96"/>
+    <text x="226" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">工作</text>
+    <text x="270" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">8 小时</text>
+    <text x="328" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">33%</text><circle cx="392" cy="162" r="5" fill="#c9bfa9"/>
+    <text x="404" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">通勤</text>
+    <text x="448" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">1 小时</text>
+    <text x="506" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">4%</text><circle cx="570" cy="162" r="5" fill="#b08a4a"/>
+    <text x="582" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">家庭</text>
+    <text x="626" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">2 小时</text>
+    <text x="684" y="166" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">8%</text><circle cx="36" cy="200" r="5" fill="#a8623f"/>
+    <text x="48" y="204" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">娱乐</text>
+    <text x="92" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">2.5 小时</text>
+    <text x="150" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">10%</text><circle cx="214" cy="200" r="5" fill="#4f7a63"/>
+    <text x="226" y="204" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">学习</text>
+    <text x="270" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">0.5 小时</text>
+    <text x="328" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">2%</text><circle cx="392" cy="200" r="5" fill="#4c8a86"/>
+    <text x="404" y="204" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">运动</text>
+    <text x="448" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">0.5 小时</text>
+    <text x="506" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">2%</text><circle cx="570" cy="200" r="5" fill="#d8d0c0"/>
+    <text x="582" y="204" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13" font-weight="600" fill="#102a43">其他</text>
+    <text x="626" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12.5" fill="#405d78">2 小时</text>
+    <text x="684" y="204" font-family="Georgia,'Times New Roman',serif" font-size="12" fill="#7f93a8">8%</text>
+  <text x="30" y="250" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#7f93a8">真正的问题往往不是「不够努力」，而是睡眠被压缩、学习被挤到最后、娱乐以被动方式悄悄膨胀。</text>
+</svg>

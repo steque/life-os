@@ -1,0 +1,332 @@
+{
+  "hero-ridge": {
+    "file": "assets/images/hero/hero-ridge.webp",
+    "alt": "晨光中云雾缭绕的青翠山谷与远处层叠的群山",
+    "width": 1700,
+    "height": 1129,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+  },
+  "direction-a": {
+    "file": "assets/images/modules/direction-a.webp",
+    "alt": "日出时分，雪山峰顶从翻涌的云海中露出",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4"
+  },
+  "direction-b": {
+    "file": "assets/images/modules/direction-b.webp",
+    "alt": "层层叠叠的远山在薄雾中若隐若现",
+    "width": 1280,
+    "height": 1920,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"
+  },
+  "direction-c": {
+    "file": "assets/images/modules/direction-c.webp",
+    "alt": "一个人在山顶日出时张开双臂面向远方",
+    "width": 1280,
+    "height": 854,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88"
+  },
+  "direction-d": {
+    "file": "assets/images/modules/direction-d.webp",
+    "alt": "绿色山丘上的石圈与远处的晚霞",
+    "width": 1150,
+    "height": 767,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e"
+  },
+  "goal-a": {
+    "file": "assets/images/modules/goal-a.webp",
+    "alt": "两个人在笔记本电脑前用笔记本讨论并规划目标",
+    "width": 1280,
+    "height": 854,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"
+  },
+  "goal-b": {
+    "file": "assets/images/modules/goal-b.webp",
+    "alt": "运动员在红色跑道上做起跑准备",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211"
+  },
+  "goal-c": {
+    "file": "assets/images/modules/goal-c.webp",
+    "alt": "蓝天下的山谷与远处层叠的群山",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+  },
+  "goal-d": {
+    "file": "assets/images/modules/goal-d.webp",
+    "alt": "木桌上放着写有笔记的笔记本、钢笔与眼镜",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1517842645767-c639042777db"
+  },
+  "time-a": {
+    "file": "assets/images/modules/time-a.webp",
+    "alt": "晨光中的书桌：笔记本电脑、咖啡杯与笔记本",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1499750310107-5fef28a66643"
+  },
+  "time-b": {
+    "file": "assets/images/modules/time-b.webp",
+    "alt": "一只手拿着钢笔在日程本上写下计划",
+    "width": 1280,
+    "height": 852,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b"
+  },
+  "time-c": {
+    "file": "assets/images/modules/time-c.webp",
+    "alt": "双手在笔记本电脑上专注工作",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+  },
+  "time-d": {
+    "file": "assets/images/modules/time-d.webp",
+    "alt": "摆着笔记本电脑、摊开的笔记本与咖啡的整洁桌面",
+    "width": 1280,
+    "height": 960,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1501504905252-473c47e087f8"
+  },
+  "energy-a": {
+    "file": "assets/images/modules/energy-a.webp",
+    "alt": "夕阳下的海边，一个人静坐冥想",
+    "width": 1150,
+    "height": 1337,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1506126613408-eca07ce68773"
+  },
+  "energy-b": {
+    "file": "assets/images/modules/energy-b.webp",
+    "alt": "傍晚逆光中奔跑的人群剪影",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5"
+  },
+  "energy-c": {
+    "file": "assets/images/modules/energy-c.webp",
+    "alt": "仰望树冠，阳光透过枝叶洒下",
+    "width": 900,
+    "height": 1350,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1518495973542-4542c06a5843"
+  },
+  "energy-d": {
+    "file": "assets/images/modules/energy-d.webp",
+    "alt": "清晨海滩上的柔和阳光与缓缓涌来的海浪",
+    "width": 1280,
+    "height": 851,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  "habit-a": {
+    "file": "assets/images/modules/habit-a.webp",
+    "alt": "一双跑鞋踏在石阶上，象征日复一日的行动",
+    "width": 1150,
+    "height": 766,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8"
+  },
+  "habit-b": {
+    "file": "assets/images/modules/habit-b.webp",
+    "alt": "清晨窗边的咖啡杯与绿植",
+    "width": 1280,
+    "height": 1920,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+  },
+  "habit-c": {
+    "file": "assets/images/modules/habit-c.webp",
+    "alt": "一只手拿着笔在计划表上书写，旁边是一杯咖啡",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173"
+  },
+  "habit-d": {
+    "file": "assets/images/modules/habit-d.webp",
+    "alt": "森林中通向远方的木桥步道",
+    "width": 1150,
+    "height": 766,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d"
+  },
+  "learn-a": {
+    "file": "assets/images/modules/learn-a.webp",
+    "alt": "灯光柔和的长廊图书馆，两侧是高大的书架",
+    "width": 1280,
+    "height": 1183,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570"
+  },
+  "learn-b": {
+    "file": "assets/images/modules/learn-b.webp",
+    "alt": "一只手从书架上取下一本书",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0"
+  },
+  "learn-c": {
+    "file": "assets/images/modules/learn-c.webp",
+    "alt": "一摞色彩柔和的书籍",
+    "width": 1280,
+    "height": 851,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6"
+  },
+  "learn-d": {
+    "file": "assets/images/modules/learn-d.webp",
+    "alt": "摆满书籍的整面书架",
+    "width": 1280,
+    "height": 751,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1507842217343-583bb7270b66"
+  },
+  "balance-a": {
+    "file": "assets/images/modules/balance-a.webp",
+    "alt": "一群朋友在日落时分的海边并肩而立",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1511895426328-dc8714191300"
+  },
+  "balance-b": {
+    "file": "assets/images/modules/balance-b.webp",
+    "alt": "母亲和两个孩子在沙发上一起看书",
+    "width": 1280,
+    "height": 854,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1476703993599-0035a21b17a9"
+  },
+  "balance-c": {
+    "file": "assets/images/modules/balance-c.webp",
+    "alt": "一碗色彩丰富的健康蔬菜餐",
+    "width": 1150,
+    "height": 783,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1490645935967-10de6ba17061"
+  },
+  "balance-d": {
+    "file": "assets/images/modules/balance-d.webp",
+    "alt": "明亮整洁的厨房，有人正在准备晚餐",
+    "width": 1280,
+    "height": 767,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1556911220-bff31c812dba"
+  },
+  "review-a": {
+    "file": "assets/images/modules/review-a.webp",
+    "alt": "钢笔在纸上写下整页文字的特写",
+    "width": 1280,
+    "height": 961,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1455390582262-044cdead277a"
+  },
+  "review-b": {
+    "file": "assets/images/modules/review-b.webp",
+    "alt": "银河下的山峦与静谧的夜空",
+    "width": 1280,
+    "height": 854,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1519681393784-d120267933ba"
+  },
+  "review-c": {
+    "file": "assets/images/modules/review-c.webp",
+    "alt": "黄昏中坐在山丘上阅读的人影",
+    "width": 1280,
+    "height": 960,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1491841550275-ad7854e35ca6"
+  },
+  "review-d": {
+    "file": "assets/images/modules/review-d.webp",
+    "alt": "木船船头指向阿尔卑斯山间的湖泊与群山",
+    "width": 1280,
+    "height": 853,
+    "author": "Unsplash 社区摄影师",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1"
+  }
+}

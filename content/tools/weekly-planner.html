@@ -1,0 +1,83 @@
+<div class="tool-layout">
+  <div class="tool-main">
+    <div class="data-bar" data-data-bar>
+      <span class="data-bar-status"><span class="dot" aria-hidden="true"></span><span data-save-status>数据只保存在本机浏览器</span></span>
+      <div class="data-bar-actions">
+        <button class="btn btn-soft btn-sm" type="button" data-export>导出 JSON</button>
+        <button class="btn btn-soft btn-sm" type="button" data-import>导入数据</button>
+        <input type="file" accept="application/json,.json" hidden data-import-file>
+        <button class="btn btn-danger btn-sm" type="button" data-clear>清空数据</button>
+      </div>
+    </div>
+
+    <section class="tool-panel" aria-labelledby="wpWeekTitle">
+      <div class="wp-weekbar">
+        <div>
+          <h2 class="tool-panel-title" id="wpWeekTitle">本周计划</h2>
+          <span class="wp-week-label" data-wp-label></span>
+          <span class="wp-week-range" data-wp-range></span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+          <div class="stepper">
+            <button type="button" data-wp-prev aria-label="上一周">‹</button>
+            <span class="stepper-label" data-wp-steplabel></span>
+            <button type="button" data-wp-next aria-label="下一周">›</button>
+          </div>
+          <button class="btn btn-soft btn-sm" type="button" data-wp-today>回到本周</button>
+        </div>
+      </div>
+
+      <div class="stat-row stat-row-3" data-wp-stats></div>
+
+      <div class="wp-top-grid" style="margin-top:18px">
+        <div>
+          <h3 style="font-size:15px;margin-bottom:10px">本周重点目标 <span class="text-muted" style="font-weight:400;font-size:12.5px">· 最多三个</span></h3>
+          <div class="wp-focus-list" data-wp-focus></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="wpEvents">重要日程</label>
+          <textarea class="textarea" id="wpEvents" rows="4" style="min-height:112px" placeholder="每行一条，例如：&#10;周三 14:00 项目评审&#10;周五 截止报销" data-wp-events></textarea>
+        </div>
+      </div>
+
+      <div class="wp-days" data-wp-days style="margin-top:20px"></div>
+    </section>
+
+    <section class="tool-panel" aria-labelledby="wpSummaryTitle">
+      <div class="tool-panel-head">
+        <div>
+          <h3 class="tool-panel-title" id="wpSummaryTitle">本周总结</h3>
+          <p class="tool-panel-desc">周末花五分钟写几句：完成了什么、哪里卡住了、下周要调整什么。需要更完整的复盘时，可以使用「每周复盘工具」。</p>
+        </div>
+      </div>
+      <textarea class="textarea" rows="5" placeholder="这一周最重要的进展是……&#10;没有完成的事情与原因是……&#10;下周想换一种做法的是……" data-wp-summary aria-label="本周总结"></textarea>
+    </section>
+  </div>
+
+  <aside class="tool-aside">
+    <div class="tool-hint">
+      <h3>每周计划的关键</h3>
+      <ul>
+        <li><strong>先定重点</strong>：本周重点最多三个，多了就等于没有。</li>
+        <li><strong>每天三件事</strong>：只写真正推动目标的事，而不是待办清单。</li>
+        <li><strong>留出余量</strong>：不要把每天塞满，给突发任务和休息留位置。</li>
+        <li><strong>先计划，再执行</strong>：建议周日晚上或周一早上完成本周计划。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>与每周复盘配合</h3>
+      <ul>
+        <li>周末先把「本周总结」写完。</li>
+        <li>再到「每周复盘工具」里回答更深的问题。</li>
+      </ul>
+    </div>
+    <div class="tool-hint">
+      <h3>关于数据</h3>
+      <ul>
+        <li>计划按周保存在当前浏览器的 LocalStorage。</li>
+        <li>切换周次时，过去几周的计划仍然保留。</li>
+        <li>换设备前记得先导出 JSON 备份。</li>
+      </ul>
+    </div>
+  </aside>
+</div>
