@@ -4863,17 +4863,23 @@ a.tag:hover {
     display: inline-grid;
   }
 
+  .nav-actions {
+    margin-left: auto;
+  }
+
   .site-nav {
-    position: fixed;
-    top: var(--header-h);
+    position: absolute;
+    top: 100%;
     left: 0;
     right: 0;
-    bottom: 0;
+    height: calc(100vh - var(--header-h));
+    height: calc(100dvh - var(--header-h));
     margin: 0;
     background: var(--paper);
     border-top: 1px solid var(--line);
     padding: 18px clamp(20px, 4vw, 40px) 40px;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     display: none;
   }
 

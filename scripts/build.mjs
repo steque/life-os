@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { site, principles, systemLayers, modules, moduleById, tools, toolById } from "../content/site.mjs";
-import { icon, githubIcon, brandMark, faviconSvg, spriteSvg, standaloneIcon, icons } from "./icons.mjs";
+import { icon, brandMark, faviconSvg, spriteSvg, standaloneIcon, icons } from "./icons.mjs";
 import { renderMarkdown, countText, escapeHtml } from "./markdown.mjs";
 import {
   systemArchitectureSvg,
@@ -204,12 +204,10 @@ function headerHtml(rel, active) {
       </ul>
       <div class="mobile-nav-extra">
         <a class="btn btn-primary btn-sm" href="${rel}tools/">打开实践工具</a>
-        <a class="btn btn-secondary btn-sm" href="${site.repoUrl}" target="_blank" rel="noopener">GitHub 仓库</a>
       </div>
     </nav>
     <div class="nav-actions">
       <button class="icon-btn" type="button" data-search-open aria-label="搜索站内文章">${icon("search")}</button>
-      <a class="icon-btn github-link" href="${site.repoUrl}" target="_blank" rel="noopener" aria-label="GitHub 仓库">${githubIcon}</a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="打开菜单" aria-expanded="false" aria-controls="siteNav">
         ${icon("menu", "icon-menu")}${icon("close", "icon-close")}
       </button>
@@ -256,15 +254,12 @@ function footerHtml(rel) {
           <li><a href="${rel}about/">关于本站</a></li>
           <li><a href="${rel}sitemap/">网站地图</a></li>
           <li><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">内容授权 CC BY-NC-SA 4.0</a></li>
-          <li><a href="${site.repoUrl}" target="_blank" rel="noopener">GitHub 项目地址</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> ${site.name} Life OS · ${site.tagline}</span>
       <span class="footer-bottom-links">
-        <a href="${site.githubPagesUrl}" target="_blank" rel="noopener">${site.githubPagesUrl.replace("https://", "")}</a>
-        <a href="${site.repoUrl}/issues" target="_blank" rel="noopener">反馈与建议</a>
         <span>本站内容为一般性自我管理参考，不构成医疗、心理或财务专业建议。</span>
       </span>
     </div>
@@ -665,7 +660,6 @@ function buildHome() {
           alternateName: site.enName,
           url: `${BASE}/`,
           logo: `${BASE}/assets/images/icons/favicon.svg`,
-          sameAs: [site.repoUrl],
         },
       ],
     })
@@ -1346,10 +1340,10 @@ ${breadcrumbHtml(rel, [
         <p>本站是纯静态网站，没有后端服务器、没有账号系统、没有统计脚本。六个实践工具中你输入的全部内容，只保存在当前浏览器的 LocalStorage 里；你可以随时在工具顶部导出为 JSON 文件或一键清空。</p>
 
         <h2>版权与许可</h2>
-        <p>本站文字内容采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 许可协议，欢迎在注明出处的前提下用于非商业分享。网站代码以 MIT 许可开源，仓库地址：<a href="${site.repoUrl}" target="_blank" rel="noopener">github.com/steque/life-os</a>。站内使用的摄影图片均来自 Unsplash，遵循 Unsplash License，具体来源与授权信息见 <a href="${rel}IMAGE_SOURCES.md" target="_blank" rel="noopener">IMAGE_SOURCES.md</a>。</p>
+        <p>本站文字内容采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 许可协议，欢迎在注明出处的前提下用于非商业分享。网站代码以 MIT 许可开源。站内使用的摄影图片均来自 Unsplash，遵循 Unsplash License，具体来源与授权信息见 <a href="${rel}IMAGE_SOURCES.md" target="_blank" rel="noopener">IMAGE_SOURCES.md</a>。</p>
 
         <h2>反馈与参与</h2>
-        <p>如果你发现文章中的事实错误、失效链接，或者有想看到的主题，欢迎在 GitHub 仓库提交 Issue 或 Pull Request。这个项目会持续更新，你的反馈会让它变得更有用。</p>
+        <p>这个项目会持续更新，内容会随着阅读与实践不断修订。如果你发现文章中的事实错误或失效链接，欢迎通过你获取本站的渠道告诉我们，你的反馈会让它变得更有用。</p>
       </div>
       <aside>
         <div class="about-card">
@@ -1367,8 +1361,6 @@ ${breadcrumbHtml(rel, [
             <li><a href="${rel}reading-list/">阅读清单：全部文章</a></li>
             <li><a href="${rel}tools/">六个实践工具</a></li>
             <li><a href="${rel}sitemap/">网站地图</a></li>
-            <li><a href="${site.githubPagesUrl}" target="_blank" rel="noopener">在线访问地址</a></li>
-            <li><a href="${site.repoUrl}" target="_blank" rel="noopener">GitHub 仓库</a></li>
           </ul>
         </div>
         <div class="about-card">
@@ -1602,7 +1594,7 @@ ${urls
 - 作者信息：所使用图片的元数据中未提供可核实的摄影师姓名，因此统一标注为「Unsplash 社区摄影师」；表格中的「原图地址」即图片在 Unsplash CDN 上的唯一地址
 - 版权归属：图片版权归各自摄影师所有，本站仅在 Unsplash License 允许的范围内使用
 
-> 如果某张图片的作者希望补充署名或撤下图片，请在 [GitHub 仓库](${site.repoUrl}) 提交 Issue，我们会尽快处理。
+> 如果某张图片的作者希望补充署名或撤下图片，请通过你获取本站的渠道联系我们，我们会尽快处理。
 
 | 键名 | 本地文件 | 作者 / 来源方 | 授权协议 | 原图地址 |
 | --- | --- | --- | --- | --- |
